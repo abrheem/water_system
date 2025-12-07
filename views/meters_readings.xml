@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="readings_view_tree" model="ir.ui.view">
+        <field name="name">readings tree</field>
+        <field name="model">meters.readings</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="linked_counter"/>
+                <field name="prerioas_readings"/>
+                <field name="current_readings"/>
+                <field name="prerioas"/>
+                <field name="water_value"/>
+                <field name="readings_date"/>
+                <field name="responsidle"/> 
+            </list>
+        </field>
+    </record>
+
+    <record id="readings_view_form" model="ir.ui.view">
+        <field name="name">readings form</field>
+        <field name="model">meters.readings</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="ref"/>
+                            <h1>
+                                <field name="ref"/>
+                            </h1>
+                        <label for="linked_counter"/>
+                            <h3>
+                                <field name="linked_counter"/>
+                            </h3>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="prerioas_readings"/>
+                            <field name="current_readings"/>
+                            <field name="consumption"/>
+                            <field name="prerioas"/>
+                            <field name="water_value"/>
+                            <field name="total_due"/>
+                            
+                        </group>
+                        <group>           
+                            <field name="readings_date" />                           
+                            <field name="number_day" />                           
+                            <field name="responsidle" />
+                            <field name="meters_id"/>                                                     
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string='Water Invoice'>
+                            <field name="inverse_ids" /> 
+                        </page>
+                    </notebook>
+                </sheet>
+                
+            </form>
+        </field>
+    </record>
+    <record id="readings_action" model="ir.actions.act_window">
+        <field name="name">Meters Readings</field>
+        <field name="res_model">meters.readings</field>
+
+    </record>
+    <menuitem
+        id="readings_ment_item"
+        name="The Readings"
+        action="readings_action"
+        parent="meters_menu"
+        />
+
+
+</odoo>

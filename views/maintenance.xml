@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="maintenance_view_tree" model="ir.ui.view">
+        <field name="name">maintenance tree</field>
+        <field name="model">maintenance</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="client"/>
+                <field name="order_numder"/>
+                <field name="type_of_communlcation"/>
+                <field name="constrution_date"/>
+                <field name="processing_date"/> 
+            </list>
+        </field>
+    </record>
+
+    <record id="maintenance_view_form" model="ir.ui.view">
+        <field name="name">maintenance form</field>
+        <field name="model">maintenance</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <header>
+                        <field name="type_of_communlcation"  widget="statusbar" clickable="1" options="{'clickable': 1}"/>
+                    </header>
+                    <div class="oe_title">
+                        <label for="order_numder"/>
+                            <h1>
+                                <field name="order_numder"/>
+                            </h1>
+                        <label for="client"/>
+                            <h3>
+                                <field name="client"/>
+                            </h3>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="constrution_date"/>
+                            <field name="processing_date"/>
+                        </group>
+                        <group>           
+                            <field name="thecase" />                          
+                            <field name="customers_id" />                          
+                        </group>
+                    </group>
+                    <group>
+                        <field name="description"/>
+                    </group>
+                </sheet>
+                
+            </form>
+        </field>
+    </record>
+    <record id="maintenance_action" model="ir.actions.act_window">
+        <field name="name">The Maintenance</field>
+        <field name="res_model">maintenance</field>
+
+    </record>
+    <menuitem
+        id="maintenance_ment_item"
+        name="The Maintenance"
+        action="maintenance_action"
+        parent="services_menu"
+        />
+
+
+</odoo>

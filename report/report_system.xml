@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="report_system" model="ir.actions.report">
+        <field name="name">System Report</field>
+        <field name="model">water.customers</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="binding_model_id" ref="model_water_customers"/>
+        <field name="binding_type">report</field>
+        <field name="report_name">water_system.report_system_template</field>
+    </record>
+
+
+    <template id="report_system_template">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <t t-foreach="docs" t-as="rec">
+                    <header><h1>Report System Report</h1></header>
+                    <br/> 
+                    <h4>ref: <t t-esc="rec.ref"/></h4>
+                    <br/>
+                    <t t-foreach="rec.maintenance_ids" t-as="maintenance">
+                        <t t-esc="maintenance.order_numder"/>
+                    </t>
+                    <br/> 
+                    <h4>Customer Name: <t t-esc="rec.customer_name"/></h4>
+                    <br/> 
+                    <h4>The Report is Address: <t t-esc="rec.address"/></h4> 
+                    <br/>
+                     <!-- <t t-foreach="rec.meters_ids" t-as="meters">
+                        <t t-esc="meters.location"/>
+                     </t> -->
+                    <t t-foreach="rec.invoice_ids" t-as="invoice">
+                                <t t-esc="invoice.release_date"/>
+                    </t>
+                     <br/>
+                     <t t-esc="'~' * 97"/>
+                       <style>
+                        table {
+                        width: 100%;
+                        border: 1px solid #b3add;
+                        border-collapse: collapse;
+                        padding: 5px;
+                        }
+                        table th {
+                        border: 1px solid #b3add;
+                        padding: 5px;
+                        background: #f0f0f0;
+                        color: #313030;
+                        }
+                        table td {
+                        border: 1px solid #b3add;
+                        text-align: center;
+                        padding: 5px;
+                        background: #ffffff;
+                        color: #313030;
+                        }
+                    </style> 
+                     <table>
+                        <thead>
+                            <th colspan="2">Meter Reading</th>
+                            <th>Consumption</th>
+                            <th>Prerioas Balance</th>
+                            <th>Water Value</th>
+                            <th>total_due</th>
+                        </thead>
+                        <tbode>
+                            <t t-foreach="rec.meters_ids" t-as="meters">
+                                <t t-foreach="meters.readings_ids" t-as="readings">
+                                    <tr>
+                                        <td><t t-esc="readings.current_readings"/></td>
+                                        <td><t t-esc="readings.prerioas_readings"/></td>
+                                        <td><t t-esc="readings.consumption"/></td>
+                                        <td><t t-esc="readings.prerioas"/></td>
+                                        <td><t t-esc="readings.water_value"/></td>
+                                        <td><t t-esc="readings.total_due"/></td>
+                                    </tr>
+                                </t>    
+                            </t>
+                        </tbode>
+                     </table>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

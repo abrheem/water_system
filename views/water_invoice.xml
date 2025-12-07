@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="invoice_view_tree" model="ir.ui.view">
+        <field name="name">invoice tree</field>
+        <field name="model">water.invoice</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="customers_id"/>
+                <field name="associated_reading"/>
+                <field name="additional_fees"/>
+                <!-- <field name="total_due"/> -->
+                <field name="release_date"/> 
+                <field name="date_due"/>
+                <field name="status"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="invoice_view_form" model="ir.ui.view">
+        <field name="name">invoice form</field>
+        <field name="model">water.invoice</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <header>
+                        <field name="status"  widget="statusbar" clickable="1" options="{'clickable': 1}"/>
+                    </header>
+                    <div class="oe_title">
+                        <label for="ref"/>
+                            <h1>
+                                <field name="ref"/>
+                            </h1>
+                        <label for="customers_id"/>
+                            <h3>
+                                <field name="customers_id"/>
+                            </h3>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="associated_reading"/>
+                            <field name="additional_fees"/>
+                            <!-- <field name="total_due"/> -->
+                        </group>
+                        <group>           
+                            <field name="release_date" />
+                            <field name="date_due" />
+                            <!-- <field name="consumption_value" /> -->
+                        </group>
+                    </group>
+                    <!-- <notebook>
+                        <page>
+                            <field name="meters_ids"/>
+                        </page>
+                    </notebook> -->
+                </sheet>
+                
+            </form>
+        </field>
+    </record>
+    <record id="invoice_action" model="ir.actions.act_window">
+        <field name="name">Water Invoice</field>
+        <field name="res_model">water.invoice</field>
+
+    </record>
+    <menuitem
+        id="invoice_ment_item"
+        name="The Invoice"
+        action="invoice_action"
+        parent="services_menu"
+        />
+
+
+</odoo>

@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_customers,access_customers,model_water_customers,,1,1,1,1
+access_meters,access_meters,model_water_meters,,1,1,1,1
+access_readings,access_readings,model_meters_readings,,1,1,1,1
+access_invoice,access_invoice,model_water_invoice,,1,1,1,1
+access_payments,access_payments,model_payments,,1,1,1,1
+access_maintenance,access_maintenance,model_maintenance,,1,1,1,1

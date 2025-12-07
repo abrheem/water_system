@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <record id="customers_sequence" model="ir.sequence">
+            <field name="name">Customers Seq</field>
+            <field name="code">customers_seq</field>
+            <field name="prefix">CUS</field>
+            <field name="padding">6</field>
+        </record>
+    </data>
+</odoo>

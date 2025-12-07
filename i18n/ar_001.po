@@ -1,0 +1,416 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* water_system
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-02 08:55+0000\n"
+"PO-Revision-Date: 2025-06-03 09:25+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"Language: ar\n"
+"X-Generator: Poedit 2.3\n"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__consumption
+msgid " The Consumption"
+msgstr " المستهلك"
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__water_meters__status__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__additional_fees
+msgid "Additional Fees"
+msgstr "رسوم اضافية"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__associated_invoice
+msgid "Associated Invoice"
+msgstr "الفاتورة المرتبطة"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__constrution_date
+msgid "Constrution Date"
+msgstr "تاريخ الانشاء"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__create_uid
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__create_uid
+#: model:ir.model.fields,field_description:water_system.field_payments__create_uid
+#: model:ir.model.fields,field_description:water_system.field_water_customers__create_uid
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__create_uid
+#: model:ir.model.fields,field_description:water_system.field_water_meters__create_uid
+msgid "Created by"
+msgstr "انشاه"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__create_date
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__create_date
+#: model:ir.model.fields,field_description:water_system.field_payments__create_date
+#: model:ir.model.fields,field_description:water_system.field_water_customers__create_date
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__create_date
+#: model:ir.model.fields,field_description:water_system.field_water_meters__create_date
+msgid "Created on"
+msgstr "تاريخ الانشاء"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__current_readings
+msgid "Current Readings"
+msgstr "القراءات الحالية"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__customer_name
+msgid "Customer Name"
+msgstr "اسم العميل"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__customers_id
+msgid "Customers"
+msgstr "العملاء"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__date_due
+msgid "Date Due"
+msgstr "تاريخ الاستحقاق"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__description
+msgid "Description"
+msgstr "الوصف"
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__water_meters__status__disconnected
+msgid "Disconnected"
+msgstr "مفصول"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__display_name
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__display_name
+#: model:ir.model.fields,field_description:water_system.field_payments__display_name
+#: model:ir.model.fields,field_description:water_system.field_water_customers__display_name
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__display_name
+#: model:ir.model.fields,field_description:water_system.field_water_meters__display_name
+msgid "Display Name"
+msgstr "الاسم الظاهر"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__id
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__id
+#: model:ir.model.fields,field_description:water_system.field_payments__id
+#: model:ir.model.fields,field_description:water_system.field_water_customers__id
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__id
+#: model:ir.model.fields,field_description:water_system.field_water_meters__id
+msgid "ID"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__registration
+msgid "ID / Registration Number"
+msgstr "رقم الهوية/رقم التسجيل"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_meters__installlation_date
+msgid "Installlation Date "
+msgstr "تاريخ التركيب "
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__invoice_id
+#: model_terms:ir.ui.view,arch_db:water_system.customers_view_form
+msgid "Invoice"
+msgstr "الفتورة"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__write_uid
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__write_uid
+#: model:ir.model.fields,field_description:water_system.field_payments__write_uid
+#: model:ir.model.fields,field_description:water_system.field_water_customers__write_uid
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__write_uid
+#: model:ir.model.fields,field_description:water_system.field_water_meters__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__write_date
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__write_date
+#: model:ir.model.fields,field_description:water_system.field_payments__write_date
+#: model:ir.model.fields,field_description:water_system.field_water_customers__write_date
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__write_date
+#: model:ir.model.fields,field_description:water_system.field_water_meters__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__maintenance__type_of_communlcation__leakage
+msgid "Leakage"
+msgstr "تسرب"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_meters__customers_id
+msgid "Linked Client"
+msgstr "العميل المرتبط"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__linked_counter
+msgid "Linked Counter"
+msgstr "العداد المرتبط"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__readings_id
+msgid "Linked Readings"
+msgstr "القراءات المرتبطة"
+
+#. module: water_system
+#: model:ir.model,name:water_system.model_maintenance
+#: model:ir.model.fields,field_description:water_system.field_water_customers__maintenance_ids
+#: model_terms:ir.ui.view,arch_db:water_system.customers_view_form
+msgid "Maintenance"
+msgstr "الصيانة"
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__maintenance__type_of_communlcation__malfunction
+msgid "Malfunction"
+msgstr "عطل"
+
+#. module: water_system
+#: model_terms:ir.ui.view,arch_db:water_system.customers_view_form
+msgid "Meters"
+msgstr "العدادات"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_meters__meters_number
+msgid "Meters Number"
+msgstr "رقم العداد"
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.readings_action
+#: model:ir.model,name:water_system.model_meters_readings
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__meters_id
+msgid "Meters Readings"
+msgstr "قراءات العدادات"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__number_day
+msgid "Number of days "
+msgstr "عدد الايام "
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__order_numder
+msgid "Order Numder"
+msgstr "رقم الطلب"
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__maintenance__type_of_communlcation__other
+msgid "Other"
+msgstr "أخرى"
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__water_invoice__status__paid
+msgid "Paid"
+msgstr "مدفوع"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__paid_amount
+msgid "Paid Amount"
+msgstr "المبلغ المدفوع"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__payments_ids
+msgid "Payment"
+msgstr "دفعة"
+
+#. module: water_system
+#: model:ir.model,name:water_system.model_payments
+#: model:ir.model.fields,field_description:water_system.field_water_customers__payments_ids
+#: model_terms:ir.ui.view,arch_db:water_system.customers_view_form
+msgid "Payments"
+msgstr "الدفعات"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__payments_date
+msgid "Payments Date"
+msgstr "تاريخ الدفع"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__payments_method
+msgid "Payments Method"
+msgstr "طريقة الدفع"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__phone_number
+msgid "Phone Number "
+msgstr "رقم الهاتف "
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__prerioas_readings
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__associated_reading
+msgid "Prerioas Readings"
+msgstr "القراءات السابقة"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__readings_date
+msgid "Readings Date"
+msgstr "تاريخ القراءة"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__ref
+#: model:ir.model.fields,field_description:water_system.field_payments__ref
+#: model:ir.model.fields,field_description:water_system.field_water_customers__ref
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__ref
+msgid "Ref"
+msgstr "المرجع"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__release_date
+msgid "Release Date"
+msgstr "تاريخ الاصدار"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__responsidle
+msgid "Responsidle"
+msgstr "المسؤول"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_meters__readings_ids
+msgid "Riwayat Jual"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__status
+#: model:ir.model.fields,field_description:water_system.field_water_meters__status
+msgid "Status"
+msgstr "الحالة"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__subscription_date
+msgid "Subscription Date "
+msgstr "تاريخ الاشتراك "
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__address
+msgid "The Address"
+msgstr "العنوان"
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.customers_ment_item
+msgid "The Customers"
+msgstr "العملاء"
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.invoice_ment_item
+msgid "The Invoice"
+msgstr "الفاتورة"
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.maintenance_action
+#: model:ir.ui.menu,name:water_system.maintenance_ment_item
+msgid "The Maintenance"
+msgstr "الصيانة"
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.meters_ment_item
+#: model:ir.ui.menu,name:water_system.meters_menu
+msgid "The Meters"
+msgstr "العدادات"
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.payments_action
+msgid "The Payments"
+msgstr "الدفعات"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__processing_date
+msgid "The Processing"
+msgstr "المعالجة"
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.readings_ment_item
+#: model_terms:ir.ui.view,arch_db:water_system.meters_view_form
+msgid "The Readings"
+msgstr "القراءات"
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.services_menu
+msgid "The Services"
+msgstr "الخدمات"
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.payments_ment_item
+msgid "The payments"
+msgstr "الدفعات"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__thecase
+msgid "Thecase"
+msgstr "الحالة/القضية"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__total_due
+msgid "Total Due"
+msgstr "إجمالي المستحق"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__type_of_communlcation
+msgid "Type Of Communlcation"
+msgstr "نوع التواصل"
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__water_invoice__status__un_paid
+msgid "Un Paid"
+msgstr "غير مدفوع"
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.customers_action
+#: model:ir.model,name:water_system.model_water_customers
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__customers_id
+#: model:ir.ui.menu,name:water_system.water_customers_menu
+msgid "Water Customers"
+msgstr "عملاء المياه"
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.invoice_action
+#: model:ir.model,name:water_system.model_water_invoice
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__inverse_ids
+msgid "Water Invoice"
+msgstr "فاتورة المياه"
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.meters_action
+#: model:ir.model,name:water_system.model_water_meters
+msgid "Water Meters"
+msgstr "عدادات المياه"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__invoice_ids
+#: model:ir.model.fields,field_description:water_system.field_water_customers__meters_ids
+msgid "Water Mmeters"
+msgstr "عدادات المياه"
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.water_root_menu
+msgid "Water System"
+msgstr "نظام مؤسسة المياه"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__customers_id
+msgid "customers"
+msgstr "العملاء"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_meters__location
+msgid "location"
+msgstr "الموقع الجغرافي"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__client
+#: model:ir.model.fields,field_description:water_system.field_payments__subscriber
+msgid "subscriber"
+msgstr "المشترك"

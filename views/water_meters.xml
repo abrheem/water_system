@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="meters_view_tree" model="ir.ui.view">
+        <field name="name">meters tree</field>
+        <field name="model">water.meters</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="customers_id"/>
+                <field name="meters_number"/>
+                <field name="installlation_date"/>
+                <field name="location"/>
+                <field name="status"/> 
+            </list>
+        </field>
+    </record>
+
+    <record id="meters_view_form" model="ir.ui.view">
+        <field name="name">meters form</field>
+        <field name="model">water.meters</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="meters_number"/>
+                            <h1>
+                                <field name="meters_number"/>
+                            </h1>
+                        <!-- <label for="associated_client"/>
+                            <h3>
+                                <field name="associated_client"/>
+                            </h3> -->
+                    </div>
+                    <group>
+                        <group>
+                            <field name="installlation_date"/>
+                            <field name="location"/>
+                        </group>
+                        <group>           
+                            <field name="status" widget="statusbar" clickable="1" options="{'clickable': 1}" />                           
+                            <field name="customers_id" />                           
+                        </group>
+                    </group>
+                    <notebook>
+                        <page class='text-primary' string='The Readings'>
+                            <field name="readings_ids"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                
+            </form>
+        </field>
+    </record>
+    <record id="meters_action" model="ir.actions.act_window">
+        <field name="name">Water Meters</field>
+        <field name="res_model">water.meters</field>
+
+    </record>
+    <menuitem
+        id="meters_ment_item"
+        name="The Meters"
+        action="meters_action"
+        parent="meters_menu"
+        />
+
+
+</odoo>

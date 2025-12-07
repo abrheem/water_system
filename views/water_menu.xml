@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem
+        id="water_root_menu"
+        name="Water System"
+        web_icon="custom_addons,/water_system/static/description/icon.png"
+    />
+    
+    <menuitem
+        id="water_customers_menu"
+        name="Water Customers"       
+        parent="water_root_menu"
+        />
+    
+    <menuitem
+        id="meters_menu"
+        name="The Meters"       
+        parent="water_root_menu"
+        />
+
+    <menuitem
+        id="services_menu"
+        name="The Services"       
+        parent="water_root_menu"
+        /> 
+<!-- 
+    <menuitem
+        id="water_invoice_menu"
+        name="Water Invoices"       
+        parent="water_root_menu"
+        /> 
+
+    <menuitem
+        id="payments_menu"
+        name="The payments"       
+        parent="water_root_menu"
+        />     
+
+    <menuitem
+        id="maintenance_menu"
+        name="The Maintenance"       
+        parent="water_root_menu"
+        />      -->
+
+
+
+</odoo>

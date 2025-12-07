@@ -1,0 +1,414 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* water_system
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-02 08:55+0000\n"
+"PO-Revision-Date: 2025-06-02 08:55+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__consumption
+msgid " The Consumption"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__water_meters__status__active
+msgid "Active"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__additional_fees
+msgid "Additional Fees"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__associated_invoice
+msgid "Associated Invoice"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__constrution_date
+msgid "Constrution Date"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__create_uid
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__create_uid
+#: model:ir.model.fields,field_description:water_system.field_payments__create_uid
+#: model:ir.model.fields,field_description:water_system.field_water_customers__create_uid
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__create_uid
+#: model:ir.model.fields,field_description:water_system.field_water_meters__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__create_date
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__create_date
+#: model:ir.model.fields,field_description:water_system.field_payments__create_date
+#: model:ir.model.fields,field_description:water_system.field_water_customers__create_date
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__create_date
+#: model:ir.model.fields,field_description:water_system.field_water_meters__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__current_readings
+msgid "Current Readings"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__customer_name
+msgid "Customer Name"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__customers_id
+msgid "Customers"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__date_due
+msgid "Date Due"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__description
+msgid "Description"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__water_meters__status__disconnected
+msgid "Disconnected"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__display_name
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__display_name
+#: model:ir.model.fields,field_description:water_system.field_payments__display_name
+#: model:ir.model.fields,field_description:water_system.field_water_customers__display_name
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__display_name
+#: model:ir.model.fields,field_description:water_system.field_water_meters__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__id
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__id
+#: model:ir.model.fields,field_description:water_system.field_payments__id
+#: model:ir.model.fields,field_description:water_system.field_water_customers__id
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__id
+#: model:ir.model.fields,field_description:water_system.field_water_meters__id
+msgid "ID"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__registration
+msgid "ID / Registration Number"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_meters__installlation_date
+msgid "Installlation Date "
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__invoice_id
+#: model_terms:ir.ui.view,arch_db:water_system.customers_view_form
+msgid "Invoice"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__write_uid
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__write_uid
+#: model:ir.model.fields,field_description:water_system.field_payments__write_uid
+#: model:ir.model.fields,field_description:water_system.field_water_customers__write_uid
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__write_uid
+#: model:ir.model.fields,field_description:water_system.field_water_meters__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__write_date
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__write_date
+#: model:ir.model.fields,field_description:water_system.field_payments__write_date
+#: model:ir.model.fields,field_description:water_system.field_water_customers__write_date
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__write_date
+#: model:ir.model.fields,field_description:water_system.field_water_meters__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__maintenance__type_of_communlcation__leakage
+msgid "Leakage"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_meters__customers_id
+msgid "Linked Client"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__linked_counter
+msgid "Linked Counter"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__readings_id
+msgid "Linked Readings"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model,name:water_system.model_maintenance
+#: model:ir.model.fields,field_description:water_system.field_water_customers__maintenance_ids
+#: model_terms:ir.ui.view,arch_db:water_system.customers_view_form
+msgid "Maintenance"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__maintenance__type_of_communlcation__malfunction
+msgid "Malfunction"
+msgstr ""
+
+#. module: water_system
+#: model_terms:ir.ui.view,arch_db:water_system.customers_view_form
+msgid "Meters"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_meters__meters_number
+msgid "Meters Number"
+msgstr ""
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.readings_action
+#: model:ir.model,name:water_system.model_meters_readings
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__meters_id
+msgid "Meters Readings"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__number_day
+msgid "Number of days "
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__order_numder
+msgid "Order Numder"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__maintenance__type_of_communlcation__other
+msgid "Other"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__water_invoice__status__paid
+msgid "Paid"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__paid_amount
+msgid "Paid Amount"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__payments_ids
+msgid "Payment"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model,name:water_system.model_payments
+#: model:ir.model.fields,field_description:water_system.field_water_customers__payments_ids
+#: model_terms:ir.ui.view,arch_db:water_system.customers_view_form
+msgid "Payments"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__payments_date
+msgid "Payments Date"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_payments__payments_method
+msgid "Payments Method"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__phone_number
+msgid "Phone Number "
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__prerioas_readings
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__associated_reading
+msgid "Prerioas Readings"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__readings_date
+msgid "Readings Date"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__ref
+#: model:ir.model.fields,field_description:water_system.field_payments__ref
+#: model:ir.model.fields,field_description:water_system.field_water_customers__ref
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__ref
+msgid "Ref"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__release_date
+msgid "Release Date"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__responsidle
+msgid "Responsidle"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_meters__readings_ids
+msgid "Riwayat Jual"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__status
+#: model:ir.model.fields,field_description:water_system.field_water_meters__status
+msgid "Status"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__subscription_date
+msgid "Subscription Date "
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__address
+msgid "The Address"
+msgstr ""
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.customers_ment_item
+msgid "The Customers"
+msgstr ""
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.invoice_ment_item
+msgid "The Invoice"
+msgstr ""
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.maintenance_action
+#: model:ir.ui.menu,name:water_system.maintenance_ment_item
+msgid "The Maintenance"
+msgstr ""
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.meters_ment_item
+#: model:ir.ui.menu,name:water_system.meters_menu
+msgid "The Meters"
+msgstr ""
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.payments_action
+msgid "The Payments"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__processing_date
+msgid "The Processing"
+msgstr ""
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.readings_ment_item
+#: model_terms:ir.ui.view,arch_db:water_system.meters_view_form
+msgid "The Readings"
+msgstr ""
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.services_menu
+msgid "The Services"
+msgstr ""
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.payments_ment_item
+msgid "The payments"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__thecase
+msgid "Thecase"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__total_due
+msgid "Total Due"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__type_of_communlcation
+msgid "Type Of Communlcation"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields.selection,name:water_system.selection__water_invoice__status__un_paid
+msgid "Un Paid"
+msgstr ""
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.customers_action
+#: model:ir.model,name:water_system.model_water_customers
+#: model:ir.model.fields,field_description:water_system.field_water_invoice__customers_id
+#: model:ir.ui.menu,name:water_system.water_customers_menu
+msgid "Water Customers"
+msgstr ""
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.invoice_action
+#: model:ir.model,name:water_system.model_water_invoice
+#: model:ir.model.fields,field_description:water_system.field_meters_readings__inverse_ids
+msgid "Water Invoice"
+msgstr ""
+
+#. module: water_system
+#: model:ir.actions.act_window,name:water_system.meters_action
+#: model:ir.model,name:water_system.model_water_meters
+msgid "Water Meters"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_customers__invoice_ids
+#: model:ir.model.fields,field_description:water_system.field_water_customers__meters_ids
+msgid "Water Mmeters"
+msgstr ""
+
+#. module: water_system
+#: model:ir.ui.menu,name:water_system.water_root_menu
+msgid "Water System"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__customers_id
+msgid "customers"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_water_meters__location
+msgid "location"
+msgstr ""
+
+#. module: water_system
+#: model:ir.model.fields,field_description:water_system.field_maintenance__client
+#: model:ir.model.fields,field_description:water_system.field_payments__subscriber
+msgid "subscriber"
+msgstr ""

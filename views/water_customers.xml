@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="customers_view_tree" model="ir.ui.view">
+        <field name="name">customers tree</field>
+        <field name="model">water.customers</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="customer_name"/>
+                <field name="phone_number"/>
+                <field name="address"/>
+                <!-- <field name="counter_number"/> -->
+                <field name="registration"/> 
+                <field name="ref"/>
+                <field name="meters_ids"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="customers_view_form" model="ir.ui.view">
+        <field name="name">customers form</field>
+        <field name="model">water.customers</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="ref"/>
+                            <h1>
+                                <field name="ref"/>
+                            </h1>
+                        <label for="customer_name"/>
+                            <h3>
+                                <field name="customer_name"/>
+                            </h3>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="address"/>
+                            <field name="subscription_date"/>
+                        </group>
+                        <group>           
+                            <field name="registration" />
+                            <field name="phone_number" />
+                            <!-- <field name="maintenance_ids" /> -->
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string='Meters'>
+                            <field name="meters_ids"/>
+                        </page>
+                        <page string='Invoice'>
+                            <field name="invoice_ids"/>
+                        </page>
+                        <page string='Payments'>
+                            <field name="payments_ids"/>
+                        </page>
+                        <page string='Maintenance'>
+                            <field name="maintenance_ids"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                
+            </form>
+        </field>
+    </record>
+    <record id="customers_action" model="ir.actions.act_window">
+        <field name="name">Water Customers</field>
+        <field name="res_model">water.customers</field>
+
+    </record>
+    <menuitem
+        id="customers_ment_item"
+        name="The Customers"
+        action="customers_action"
+        parent="water_customers_menu"
+        />
+
+
+</odoo>
